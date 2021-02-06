@@ -3,6 +3,8 @@
 ## Cloud Shell
 Ist so etwas wie eine interaktiver Zugang zu einem Rechner in der Cloud.
 Es gibt im Webinterface der Google Cloud Plarform einen Widget, in dem eine Terminal auf zu diesem Rechner bereitgestellt wird.
+
+### System
 Es handelt sich um eine Linux System 
 
     > uname -a
@@ -13,6 +15,17 @@ Es ist auch ein Online-Editor enthalten.
 
 Aus der Dokumentation ist zu entnehmen, dass man 5GB persistenten Speicherplatz in seinem Home-Verzeichnis hat.
 Die VM wird 20 min nach der Abmeldung offenbar heruntergefahren. 
+
+### Docker 
+Die Porzessliste offenbart auch einen laufenden Docker Daemon.
+
+    docker run hello-world
+
+Startet sogar den Docker HelloWorld Container.
+
+### SSH Zugang
+Theoretisch müsste sich ein SSH Zugang zu der VM etablieren lassen.
+Mir ist aber derzeit nicht bekannt wir ein solcher eingerichtet werden kann
 
 ## Beispielprojekt
 In dem ``Hello World`` Tutorial clont man ein Google Beispielprojekt in disen Cloud Shell Rechner.
