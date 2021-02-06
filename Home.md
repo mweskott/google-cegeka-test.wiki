@@ -34,5 +34,21 @@ Man kann das GO Programm interaktiv in der Cloud Shell starten
 
 Die Cloud Shell stellt auch einen Webzugang über eine Button zu der laufenden Anwendung bereit
 
-    https://8080-a77affa9-a237-4965-b055-f7054a305c65.europe-west1.cloudshell.dev/?authuser=0
+    https://8080-a77affa9-a237-4965-b055-f7054a305c65.europe-west1.cloudshell.dev
 
+## Installieren der Anwendung in der App Engine
+
+Mir dem Kommando
+
+    > gcloud app create
+    us-west4
+    
+wird die Anwendung erstellt und einer Cloud-Region zugeordnet - hier '''us-west4'''.
+
+    > gcloud add deploy
+
+Installiert die Anwendungsartefakte auf dem Zielsystem.
+Eine öffeintliche Adresse wird bei dem Vorgang ausgegeben:
+
+    http://inspired-cortex-299509.appspot.com
+    http://inspired-cortex-299509.wn.r.appspot.com
