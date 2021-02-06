@@ -8,6 +8,11 @@ Es handelt sich um eine Linux System
     > uname -a
     Linux cs-1045817691350-default-default-qh5dg 5.4.89+ #1 SMP Thu Jan 21 19:44:12 PST 2021 x86_64 GNU/Linux
 
+Auf dem System sind alle relevanten Tools zum Zugriff auf die Google Cloud (gcloud) vorinstalliert und richtig konfiguriert.
+Es ist auch ein Online-Editor enthalten.
+
+Aus der Dokumentation ist zu entnehmen, dass man 5GB persistenten Speicherplatz in seinem Home-Verzeichnis hat.
+Die VM wird 20 min nach der Abmeldung offenbar heruntergefahren. 
 
 ## Beispielprojekt
 In dem ``Hello World`` Tutorial clont man ein Google Beispielprojekt in disen Cloud Shell Rechner.
