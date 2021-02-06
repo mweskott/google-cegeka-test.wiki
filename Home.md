@@ -1,4 +1,4 @@
-Welcome to the google-cegeka-test wiki!
+# Google Cloud HelloWorld Totorial
 
 ## Cloud Shell
 Ist so etwas wie eine interaktiver Zugang zu einem Rechner in der Cloud.
@@ -18,4 +18,21 @@ In dem git Projekt befinden sich eine ganze Reiche von Beispielen.
 Die eigentliche Hello-World-Anwendung befindet sich dann im Umterverzeichnis
 
     appengine/go11x/helloworld
+
+Der einfache GO Code macht mit wenigen Programmzeilen einen Webserver auf und liefert immer die Text '''Hello World!''' zurück.
+
+Die Datei '''app.yaml''' ist eine Art Deploymentdescriptor.
+Der Inhalt spezifiziert bei dem Beispiel die Laufzeitumgebung
+
+    runtime: go115
+
+## Ausführung in der Cloud Shell
+
+Man kann das GO Programm interaktiv in der Cloud Shell starten
+
+    > go run .
+
+Die Cloud Shell stellt auch einen Webzugang über eine Button zu der laufenden Anwendung bereit
+
+    https://8080-a77affa9-a237-4965-b055-f7054a305c65.europe-west1.cloudshell.dev/?authuser=0
 
