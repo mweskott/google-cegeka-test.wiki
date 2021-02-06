@@ -48,7 +48,14 @@ wird die Anwendung erstellt und einer Cloud-Region zugeordnet - hier '''us-west4
     > gcloud add deploy
 
 Installiert die Anwendungsartefakte auf dem Zielsystem.
-Eine öffeintliche Adresse wird bei dem Vorgang ausgegeben:
+Eine öffentliche Adresse wird bei dem Vorgang ausgegeben:
 
     http://inspired-cortex-299509.appspot.com
     http://inspired-cortex-299509.wn.r.appspot.com
+
+Bei dem Vorgang wird erwähnt, dass 5 Deteien über Google Cloud Storage hochgeladen werden.
+Wo die Compilierung der Go Sourcen stattfindet ist aber noch nicht klar.
+
+Auf dem Dashboard der '''App Engine''' im Web Interface ist die Anwendung sichtbar.
+Ihr betrieb verursacht bereits (wenn auch sehr gering) Kosten für Storage, Bandbreite und CPU-Last.
+ 
