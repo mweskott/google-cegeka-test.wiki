@@ -54,6 +54,9 @@ Eine öffentliche Adresse wird bei dem Vorgang ausgegeben:
     http://inspired-cortex-299509.wn.r.appspot.com
 
 Der Name setzt sich aus der Projekt-ID ``inspired-cortex-299509`` zusammen, die auch in den Projekteinstellungen steht aber offenbar nicht so einfach geändert werden kann.
+Mir ist auch nicht bekannt woher dieser Name kommt.
+Evtl. hätte man ihn bei der Einrichtung des Projektes anpassen können.
+Das Projekt `markus-weskott-cegeka-test` existierte aber bereits (wenn auch unter einem anderen Namen).
 
 Bei dem Vorgang wird erwähnt, dass 5 Deteien über Google Cloud Storage hochgeladen werden.
 Wo die Compilierung der Go Sourcen stattfindet ist aber noch nicht klar.
