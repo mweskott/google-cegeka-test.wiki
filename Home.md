@@ -1,4 +1,4 @@
-# Google Cloud HelloWorld Totorial
+# Google Cloud HelloWorld Tutorial
 
 ## Cloud Shell
 Ist so etwas wie eine interaktiver Zugang zu einem Rechner in der Cloud.
@@ -10,7 +10,7 @@ Es handelt sich um eine Linux System
 
 
 ## Beispielprojekt
-In dem 'Hello World' Tutorial clont man ein Google Beispielprojekt in disen Cloud Shell Rechner.
+In dem ``Hello World`` Tutorial clont man ein Google Beispielprojekt in disen Cloud Shell Rechner.
 
     > git clone https://github.com/GoogleCloudPlatform/golang-samples
 
@@ -19,9 +19,9 @@ Die eigentliche Hello-World-Anwendung befindet sich dann im Umterverzeichnis
 
     appengine/go11x/helloworld
 
-Der einfache GO Code macht mit wenigen Programmzeilen einen Webserver auf und liefert immer die Text '''Hello World!''' zurück.
+Der einfache GO Code macht mit wenigen Programmzeilen einen Webserver auf und liefert immer die Text ``Hello World!`` zurück.
 
-Die Datei '''app.yaml''' ist eine Art Deploymentdescriptor.
+Die Datei ``app.yaml`` ist eine Art Deploymentdescriptor.
 Der Inhalt spezifiziert bei dem Beispiel die Laufzeitumgebung
 
     runtime: go115
@@ -43,7 +43,7 @@ Mir dem Kommando
     > gcloud app create
     us-west4
     
-wird die Anwendung erstellt und einer Cloud-Region zugeordnet - hier '''us-west4'''.
+wird die Anwendung erstellt und einer Cloud-Region zugeordnet - hier ``us-west4``.
 
     > gcloud add deploy
 
@@ -53,9 +53,11 @@ Eine öffentliche Adresse wird bei dem Vorgang ausgegeben:
     http://inspired-cortex-299509.appspot.com
     http://inspired-cortex-299509.wn.r.appspot.com
 
+Der Name setzt sich aus der Projekt-ID ``inspired-cortex-299509`` zusammen, die auch in den Projekteinstellungen steht aber offenbar nicht so einfach geändert werden kann.
+
 Bei dem Vorgang wird erwähnt, dass 5 Deteien über Google Cloud Storage hochgeladen werden.
 Wo die Compilierung der Go Sourcen stattfindet ist aber noch nicht klar.
 
-Auf dem Dashboard der '''App Engine''' im Web Interface ist die Anwendung sichtbar.
-Ihr betrieb verursacht bereits (wenn auch sehr gering) Kosten für Storage, Bandbreite und CPU-Last.
+Auf dem Dashboard der __App Engine__ im Web Interface ist die Anwendung sichtbar.
+Ihr Betrieb verursacht bereits (wenn auch sehr gering) Kosten für Storage, Bandbreite und CPU-Last.
  
