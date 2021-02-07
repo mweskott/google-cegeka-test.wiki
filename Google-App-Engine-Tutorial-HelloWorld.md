@@ -21,7 +21,7 @@ Der Inhalt spezifiziert bei dem Beispiel die Laufzeitumgebung
 
     runtime: go115
 
-## Ausführung in der Cloud Shell
+# Ausführung in der Cloud Shell
 
 Man kann das GO Programm interaktiv in der Cloud Shell starten
 
@@ -31,7 +31,7 @@ Die Cloud Shell stellt auch einen Webzugang über eine Button zu der laufenden A
 
     https://8080-a77affa9-a237-4965-b055-f7054a305c65.europe-west1.cloudshell.dev
 
-## Installieren der Anwendung in der App Engine
+# Installieren der Anwendung in der App Engine
 
 Mir dem Kommando
 
@@ -54,7 +54,10 @@ Evtl. hätte man ihn bei der Einrichtung des Projektes anpassen können.
 Das Projekt `markus-weskott-cegeka-test` existierte aber bereits (wenn auch unter einem anderen Namen).
 
 Bei dem Vorgang wird erwähnt, dass 5 Deteien über Google Cloud Storage hochgeladen werden.
-Wo die Compilierung der Go Sourcen stattfindet ist aber noch nicht klar.
+Es ist davon auszugehen, dass die EInstellung ``runtime: go114`` definiert wie die Anwenungsartefakte übergeben und verarbeitet werden.
+
+Bei Go muss die Anwendung als Quellcode vorliegen.
+Mit dem Befehl ``go run .`` in Verbindung mit der Datei ``module.yaml`` erfolgt dann der Compile und Start der Anwendung auf dem Zielsystem.
 
 Auf dem Dashboard der __App Engine__ im Web Interface ist die Anwendung sichtbar.
 Ihr Betrieb verursacht bereits (wenn auch sehr gering) Kosten für Storage, Bandbreite und CPU-Last.
